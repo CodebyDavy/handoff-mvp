@@ -1,0 +1,9 @@
+/*.db
+/*.db-*
+/*.sqlite*
+/demo-data/
+node_modules/
+__pycache__/
+.env*
+/design-backup-*/
+/static/*.before-*

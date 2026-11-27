@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: handoff-demo
+    runtime: python
+    plan: free
+    buildCommand: python -m py_compile server.py
+    startCommand: python server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: HANDOFF_HOST
+        value: 0.0.0.0
+      - key: HANDOFF_DEMO
+        value: "1"
